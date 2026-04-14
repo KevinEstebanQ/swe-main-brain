@@ -1,0 +1,65 @@
+# Wiki Log
+
+Append-only chronological record of all wiki operations.  
+Parse with: `grep "^## \[" wiki/log.md | tail -10`
+
+---
+
+## [2026-04-14] ingest | batch-remaining-raw-files
+Sources: ~30 remaining raw files (Django Admin/Auth/Static/Settings, algorithms supplements, DevOps, monitoring tools, security tools, SDLC docs, misc)
+Strategy: Supplements added to existing pages where possible; new pages created for distinct concepts (deployment strategies, OSI, NoSQL, serverless, UML, OpenShift, Bootstrap, Java stub). Image-heavy files and stub-only files skipped.
+Pages updated (9): django.md (admin/auth/static/settings), graph-algorithms.md (topo sort/Floyd-Warshall/Kruskal's), sorting-algorithms.md (radix/shell), kubernetes.md (kubectl ref/rollout), monitoring-observability.md (Prometheus/Grafana/OTel setup), security.md (SSRF/Nmap/Snyk/OpenSSL/pass), linux-bash.md (system/file/text/network cmds), sdlc.md (docs/SRS/UML/arch patterns)
+Pages created (9): [[concepts/deployment-strategies]], [[entities/openshift]], [[concepts/serverless]], [[concepts/osi-model]], [[concepts/nosql]], [[concepts/uml]], [[entities/java]], [[entities/bootstrap]], [[analyses/ibm-backend-capstone]]
+Pages updated (meta): index.md, log.md, overview.md
+Files skipped: capstone.md (mostly screenshots), git.md (empty), Java.md (TOC), WEBDEV.md (TOC), bootstrap.md (folded into java.md), c++.md (empty), cursos.md (TOC), Programming Languages.md (TOC), Finance Tracker Backend.md (project log/outputs only), Instana.md (config snippets only)
+Continuation doc: INGEST_CONTINUATION.md deleted — all raw files processed
+
+---
+
+## [2026-04-14] ingest | batch-ibm-backend-and-algorithms
+Sources: ~60 new raw files (Django x9, Docker, K8s, Flask, FastAPI, SQL, MongoDB, Git, Linux, Microservices, API, DevSecOps, Monitoring, SDLC, sorting algorithms, graph algorithms, security attacks)
+Strategy: Consolidated Django 9 files → 2 pages; algorithm files → 2 concept pages + 1 topic hub; security glossary → 2 wiki pages; TOC-only files skipped
+Pages created (18): [[entities/django]], [[entities/django-orm]], [[entities/docker]], [[entities/kubernetes]], [[entities/flask]], [[entities/fastapi]], [[entities/mongodb]], [[entities/git]], [[entities/linux-bash]], [[concepts/sql]], [[concepts/sorting-algorithms]], [[concepts/graph-algorithms]], [[concepts/rest-api]], [[concepts/web-security-attacks]], [[topics/algorithms]], [[topics/security]], [[topics/sdlc]], [[topics/monitoring-observability]]
+Pages updated (1): [[entities/microservices]] (was stub, now full)
+Pages updated (meta): index.md
+Pending at end of session: ~30 files — see INGEST_CONTINUATION.md
+
+---
+
+## [2026-04-13] ingest | batch-python-coursework
+Sources: 33 raw files (Python study notes, IBM coursework, built-in function docs)
+Strategy: 6 pure-TOC/empty files skipped; 12 built-in function files consolidated into one page; Open.md+different files.md consolidated; engine.md folded into sqlalchemy.md
+Pages created (16): [[topics/python]], [[topics/data-python]], [[concepts/python-builtins]], [[concepts/python-generators-iterators]], [[concepts/python-io]], [[concepts/regex]], [[concepts/python-testing]], [[entities/numpy]], [[entities/pandas]], [[entities/matplotlib]], [[entities/sqlalchemy]], [[entities/requests-lib]], [[entities/beautifulsoup]], [[entities/pyodide]], [[entities/microservices]] (existed, kept), [[concepts/twelve-factor-app]] (existed, kept)
+Pages updated: [[wiki/index]], [[wiki/overview]]
+Key additions: Python ecosystem well-seeded. Major gaps flagged: Django/FastAPI/Flask not ingested, DS&A entirely absent, Docker/K8s not ingested.
+
+---
+
+## [2026-04-13] schema-update | opt-in-wiki-enrichment
+Operation: Reverted skill-creator auto-enrichment to opt-in only
+Reason: Token cost fires on every invocation; ROI is near-zero until wiki contains personal/specific knowledge not in Claude training
+Also: Created global ~/.claude/CLAUDE.md with cross-project instructions, token-efficiency mandate, and profile section
+CLAUDE.md swe-brain updated to v1.2 — clarified enrichment is opt-in
+
+---
+
+## [2026-04-13] schema-update | skill-creation-operation
+Operation: CLAUDE.md updated to v1.1 — added Operation 0: Skill Creation
+Also updated: global skill-creator (~/.claude/skills/skill-creator/SKILL.md) to add swe-brain knowledge enrichment step in Interview and Research phase
+Effect: Skill creation from any project will now automatically check for and read relevant wiki pages before drafting
+
+---
+
+## [2026-04-13] ingest | twelve-factor-app-notes
+Source: raw/12 factor app methodology.md (personal notes)
+Pages created: [[concepts/twelve-factor-app]], [[entities/microservices]]
+Pages updated: [[wiki/index]], [[wiki/overview]]
+Key additions: Full breakdown of all 12 factors with callouts for warnings, contradictions, and gaps. Microservices stub created from source reference. Identified 5 gap pages to create on future ingests (stateless-architecture, immutable-infrastructure, environment-variables, cloud-native, secrets-management).
+
+---
+
+## [2026-04-13] init | swe-main-brain
+Operation: initialization
+Files created: CLAUDE.md, wiki/index.md, wiki/log.md, wiki/overview.md
+Structure: raw/, wiki/concepts/, wiki/entities/, wiki/topics/, wiki/analyses/, raw/assets/
+Notes: Wiki bootstrapped from the LLM Wiki pattern. Ready for first ingest.

@@ -1,0 +1,2 @@
+[[Searching Algorithms]] | [[Graphs]]
+1. A breadth-first search (BFS) is a traversal that visits a starting vertex, then all vertices of distance 1 from that vertex, then of distance 2, and so on, without revisiting a vertex.

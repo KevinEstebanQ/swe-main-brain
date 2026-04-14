@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "1f125a7296be9d65",
+    "type": "split",
+    "children": [
+      {
+        "id": "24b116449e661a1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b7460c8ed572d2c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/DevSecOps.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DevSecOps"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e82acb64b11b0ff2",
+    "type": "split",
+    "children": [
+      {
+        "id": "aaca37acddaeb65e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d04b68f231a176f4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d2047017364f085f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "token",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9555db3d06c05a01",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 401.5
+  },
+  "right": {
+    "id": "e57013ababe01903",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa759faa0fef957c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "662bcace923ddc9c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/overview.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for overview"
+            }
+          },
+          {
+            "id": "71e8de84d784eff9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/overview.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from overview"
+            }
+          },
+          {
+            "id": "206e98933f4a054d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ba65085f38547a5a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9d91b8ad6c10fe02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/overview.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0b7460c8ed572d2c",
+  "lastOpenFiles": [
+    "wiki/entities/django.md",
+    "raw/Django Authentications and Authorization.md",
+    "raw/Django views example.md",
+    "wiki/analyses/ibm-backend-capstone.md",
+    "wiki/log.md",
+    "raw/OSI model.md",
+    "wiki/concepts/osi-model.md",
+    "wiki/entities/requests-lib.md",
+    "wiki/topics/security.md",
+    "raw/DevSecOps.md",
+    "raw/Securing Secrets with pass.md",
+    "raw/Git and Github.md",
+    "wiki/entities/numpy.md",
+    "wiki/topics/sdlc.md",
+    "wiki/topics/python.md",
+    "wiki/topics/monitoring-observability.md",
+    "wiki/topics/data-python.md",
+    "wiki/topics/algorithms.md",
+    "wiki/entities/sqlalchemy.md",
+    "wiki/entities/pyodide.md",
+    "wiki/entities/openshift.md",
+    "wiki/entities/pandas.md",
+    "wiki/entities/mongodb.md",
+    "wiki/entities/microservices.md",
+    "wiki/entities/matplotlib.md",
+    "wiki/entities/linux-bash.md",
+    "wiki/topics",
+    "wiki/entities",
+    "wiki/concepts",
+    "wiki/analyses",
+    "wiki",
+    "raw/assets/Pasted image 20260409135333.png",
+    "raw/assets/Pasted image 20260409144546.png",
+    "raw/assets/Pasted image 20260409144520.png",
+    "raw/assets/Pasted image 20260409144420.png",
+    "raw/assets/Pasted image 20260409144405.png",
+    "raw/assets/Pasted image 20260409144341.png",
+    "raw/assets/Pasted image 20260409142034.png",
+    "raw/assets/Pasted image 20260409141304.png",
+    "raw/assets/Pasted image 20260409140153.png",
+    "raw/assets/Pasted image 20260409134354.png",
+    "raw/assets",
+    "raw",
+    "wiki/index.md.tmp.5062.1776141175929",
+    "wiki/index.md.tmp.5062.1776141172861",
+    "wiki/index.md.tmp.5062.1776141156428"
+  ]
+}
