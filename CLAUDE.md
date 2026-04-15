@@ -34,6 +34,20 @@ swe-main-brain/
 
 ---
 
+## Wiki Structure
+
+| Page type | Directory | For |
+|---|---|---|
+| `entity` | `wiki/entities/` | Tools, languages, frameworks, people, companies |
+| `concept` | `wiki/concepts/` | Algorithms, patterns, paradigms, techniques |
+| `topic` | `wiki/topics/` | Broad subject hubs that link many entities/concepts |
+| `analysis` | `wiki/analyses/` | Comparisons, deep dives, answered queries, blueprints |
+| `overview` | `wiki/` | Single high-level synthesis of the entire wiki |
+
+**Bidirectional linking rule:** Every new page must link to ≥2 existing pages. Every existing page that is meaningfully related to the new page must be updated to link back. Orphan pages (no inbound links) are a bug.
+
+---
+
 ## Page Conventions
 
 ### Frontmatter (every wiki page)
@@ -157,6 +171,20 @@ Triggered when you say: "lint the wiki" or "health check".
 
 ---
 
+## Wiki Ingestion Workflow
+
+Rules that apply every time a source is ingested — regardless of batch size.
+
+1. **Check the log first.** Read `wiki/log.md` source slugs to determine what's already been ingested. Do not re-process a file that already has a slug entry.
+2. **Read raw sources before writing anything.** Never create a wiki page from a file you haven't fully read.
+3. **Choose the right subdirectory.** Use the Wiki Structure table above. When uncertain: if it's a tool/framework → entity; if it's a technique/pattern → concept; if it ties many things together → topic.
+4. **Append, don't overwrite.** When updating an existing page, add new information as additional sections or callouts. Preserve existing content unless it directly contradicts the new source.
+5. **Update meta files after content.** Always update `wiki/index.md` and `wiki/log.md` *after* all page writes are complete — not interleaved.
+6. **One source slug per raw file (or logical batch).** If multiple raw files are ingested together, give the batch a single slug and list all files in the log entry.
+7. **Flag contradictions inline.** If new content conflicts with an existing page, add a `> [!contradiction]` callout on both pages, not just the new one.
+
+---
+
 ## Session Start Protocol
 
 At the start of every session (when you say "let's work on the wiki" or similar):
@@ -206,4 +234,4 @@ On request:
 
 This schema is a living document. When a pattern proves useful or a convention needs changing, I'll propose an edit to CLAUDE.md in the conversation. You approve and I make the change.
 
-Current version: **1.1** — added Skill Creation operation (2026-04-13).
+Current version: **1.2** — added Wiki Structure table, Wiki Ingestion Workflow rules, ingest skill (2026-04-14).

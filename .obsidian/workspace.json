@@ -11,14 +11,10 @@
             "id": "0b7460c8ed572d2c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "raw/DevSecOps.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "DevSecOps"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -74,8 +70,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -186,6 +181,31 @@
   },
   "active": "0b7460c8ed572d2c",
   "lastOpenFiles": [
+    "wiki/log.md.tmp.100317.1776203467903",
+    "wiki/index.md.tmp.100317.1776203460301",
+    "wiki/index.md.tmp.100317.1776203457311",
+    "wiki/index.md.tmp.100317.1776203453792",
+    "wiki/topics/agentic-engineering.md.tmp.100317.1776203443505",
+    "wiki/entities/claude-code.md.tmp.100317.1776203431635",
+    "wiki/concepts/subagent-design.md",
+    "wiki/concepts/subagent-design.md.tmp.100317.1776203425909",
+    "raw/Create custom subagents.md",
+    "raw/divmod.md",
+    "CLAUDE.md",
+    "raw/Create custom subagents 1.md",
+    "Clippings",
+    "raw/assets/03-admin-site.png",
+    "wiki/topics/agentic-engineering.md",
+    "wiki/index.md",
+    "wiki/overview.md",
+    "raw/Designing effective subagents.md",
+    "CLAUDE.md.tmp.79100.1776201640573",
+    "CLAUDE.md.tmp.79100.1776201636032",
+    "report.html",
+    "wiki/analyses/agentic-project-blueprint.md",
+    "wiki/entities/claude-code.md",
+    "raw/shanraisshan_claude-code-best-practice_ from vibe coding to agentic engineering - practice makes claude perfect.md",
+    "raw/DevSecOps.md",
     "wiki/entities/django.md",
     "raw/Django Authentications and Authorization.md",
     "raw/Django views example.md",
@@ -195,28 +215,9 @@
     "wiki/concepts/osi-model.md",
     "wiki/entities/requests-lib.md",
     "wiki/topics/security.md",
-    "raw/DevSecOps.md",
     "raw/Securing Secrets with pass.md",
     "raw/Git and Github.md",
     "wiki/entities/numpy.md",
-    "wiki/topics/sdlc.md",
-    "wiki/topics/python.md",
-    "wiki/topics/monitoring-observability.md",
-    "wiki/topics/data-python.md",
-    "wiki/topics/algorithms.md",
-    "wiki/entities/sqlalchemy.md",
-    "wiki/entities/pyodide.md",
-    "wiki/entities/openshift.md",
-    "wiki/entities/pandas.md",
-    "wiki/entities/mongodb.md",
-    "wiki/entities/microservices.md",
-    "wiki/entities/matplotlib.md",
-    "wiki/entities/linux-bash.md",
-    "wiki/topics",
-    "wiki/entities",
-    "wiki/concepts",
-    "wiki/analyses",
-    "wiki",
     "raw/assets/Pasted image 20260409135333.png",
     "raw/assets/Pasted image 20260409144546.png",
     "raw/assets/Pasted image 20260409144520.png",
@@ -225,12 +226,6 @@
     "raw/assets/Pasted image 20260409144341.png",
     "raw/assets/Pasted image 20260409142034.png",
     "raw/assets/Pasted image 20260409141304.png",
-    "raw/assets/Pasted image 20260409140153.png",
-    "raw/assets/Pasted image 20260409134354.png",
-    "raw/assets",
-    "raw",
-    "wiki/index.md.tmp.5062.1776141175929",
-    "wiki/index.md.tmp.5062.1776141172861",
-    "wiki/index.md.tmp.5062.1776141156428"
+    "raw/assets/Pasted image 20260409140153.png"
   ]
 }

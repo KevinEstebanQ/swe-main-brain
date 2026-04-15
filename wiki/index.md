@@ -22,6 +22,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[topics/sdlc]] | SDLC phases, methodologies, roles, architecture, deployment, docs, UML, arch patterns | sdlc-notes |
 | [[topics/security]] | DevSecOps, OWASP, crypto, Nmap, OpenSSL, pass, SNYK, SSRF | devsecops-notes |
 | [[topics/monitoring-observability]] | Golden signals, pillars, RUM/Synthetic, Prometheus/Grafana/OTel setup | monitoring-notes |
+| [[topics/agentic-engineering]] | Agentic workflow patterns, multi-project skill/subagent strategy, context management | claude-code-best-practice-notes |
 
 ---
 
@@ -45,6 +46,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[concepts/osi-model]] | 7 OSI layers — responsibilities and practical relevance | devsecops-notes |
 | [[concepts/serverless]] | FaaS concept — no server management, auto-scale, pay-per-use | kubernetes-notes |
 | [[concepts/uml]] | UML diagram types — structural vs behavioral, class diagram elements | sdlc-notes |
+| [[concepts/subagent-design]] | Full config reference (frontmatter, scopes, tool access, hooks, memory, permission modes) + design patterns for effective subagents | create-custom-subagents-docs, designing-effective-subagents-skilljar |
 
 ---
 
@@ -72,6 +74,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[entities/requests-lib]] | Python HTTP client — GET, POST, params, headers | requests-notes |
 | [[entities/beautifulsoup]] | HTML parser for web scraping | webscraping-notes |
 | [[entities/pyodide]] | Python in the browser (WASM), pyfetch | pyodide-notes |
+| [[entities/claude-code]] | Claude Code primitives — Subagents, Skills, Commands, Hooks; decision matrix; multi-project architecture | claude-code-best-practice-notes |
 
 ---
 
@@ -80,6 +83,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | Page | Summary | Date |
 |------|---------|------|
 | [[analyses/ibm-backend-capstone]] | IBM capstone — Flask/Django/MongoDB multi-service backend + K8s deploy | 2026-04-14 |
+| [[analyses/agentic-project-blueprint]] | Decision reference for skills vs subagents, global vs project scope, build order for to-do app + self-testing app | 2026-04-14 |
 
 ---
 
@@ -125,8 +129,11 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | java-notes | Java.md, Helper Functions.md, Sorting Algorithms/Graphs (Java code) | 2026-04-14 | [[entities/java]] |
 | bootstrap-notes | bootstrap.md | 2026-04-14 | [[entities/bootstrap]] |
 | capstone-notes | capstone project.md, Finance Tracker Backend.md | 2026-04-14 | [[analyses/ibm-backend-capstone]] |
+| claude-code-best-practice-notes | shanraisshan_claude-code-best-practice_...md | 2026-04-14 | [[entities/claude-code]], [[topics/agentic-engineering]] |
+| create-custom-subagents-docs | Create custom subagents.md | 2026-04-14 | [[concepts/subagent-design]] |
+| designing-effective-subagents-skilljar | Designing effective subagents.md | 2026-04-14 | [[concepts/subagent-design]] |
 | *(skipped)* | MySQL.md (empty), qualifications.md (empty), Projects.md (stub), Python.md (TOC), Aprendizaje/useful Functions/Sorting Algorithms/Searching Algorithms.md (TOC), IBM backend.md (TOC), DataBases.md (TOC), git.md (empty), Searching.md (empty), WEBDEV.md (TOC), c++.md (empty), cursos.md (TOC), Programming Languages.md (TOC), Django deployment.md (empty) | — | no pages |
 
 ---
 
-*Last updated: 2026-04-14 — full IBM Backend curriculum ingested (53 pages)*
+*Last updated: 2026-04-14 — subagent design concept page added from official docs + Skilljar course*

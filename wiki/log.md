@@ -5,6 +5,29 @@ Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
 ---
 
+## [2026-04-14] ingest | create-custom-subagents-docs + designing-effective-subagents-skilljar
+Source: Create custom subagents.md (official Claude Code docs), Designing effective subagents.md (Anthropic Skilljar course)
+Pages created: [[concepts/subagent-design]]
+Pages updated: [[entities/claude-code]] (added subagent-design link), [[topics/agentic-engineering]] (added subagent-design link)
+Key additions: Full subagent config reference (all frontmatter fields, scope/priority table, tool allowlist/denylist, permission modes, MCP scoping, hooks in frontmatter vs settings.json, persistent memory scopes); design patterns (description shapes input prompts, structured output format prevents runaway turns, obstacles section, tool limiting); invocation patterns (@-mention, --agent flag, background vs foreground); chaining/parallelism/resuming.
+
+---
+
+## [2026-04-14] query | agentic-project-blueprint
+Question: When to use skills vs subagents, global vs project scope, and how to apply this to a full-stack to-do app and a self-testing learning app
+Pages read: [[entities/claude-code]], [[topics/agentic-engineering]]
+Answer filed: [[analyses/agentic-project-blueprint]]
+
+---
+
+## [2026-04-14] ingest | claude-code-best-practice-notes
+Source: shanraisshan_claude-code-best-practice_...md (GitHub repo clipping — agentic engineering guide)
+Pages created: [[entities/claude-code]], [[topics/agentic-engineering]]
+Pages updated (meta): index.md, log.md
+Key additions: Full Claude Code primitive reference (Subagents vs Commands vs Skills vs Hooks decision matrix); multi-project skill library strategy; agentic workflow patterns (Research→Plan→Execute→Review→Ship); 69 tips distilled to highest-signal practices; swe-brain role as knowledge substrate for skill creation
+
+---
+
 ## [2026-04-14] ingest | batch-remaining-raw-files
 Sources: ~30 remaining raw files (Django Admin/Auth/Static/Settings, algorithms supplements, DevOps, monitoring tools, security tools, SDLC docs, misc)
 Strategy: Supplements added to existing pages where possible; new pages created for distinct concepts (deployment strategies, OSI, NoSQL, serverless, UML, OpenShift, Bootstrap, Java stub). Image-heavy files and stub-only files skipped.
