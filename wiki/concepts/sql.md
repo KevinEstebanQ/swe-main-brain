@@ -9,7 +9,7 @@ updated: 2026-04-14
 
 # SQL
 
-Structured Query Language. Standard language for relational databases. See [[entities/sqlalchemy]] (Python ORM), [[entities/django-orm]] (Django ORM), [[entities/mongodb]] (NoSQL alternative).
+Structured Query Language. Standard language for relational databases. See [[entities/sqlalchemy]] (Python ORM), [[entities/django-orm]] (Django ORM), [[entities/mongodb]] (NoSQL alternative), [[entities/java]] (JDBC — Java database connectivity).
 
 ---
 

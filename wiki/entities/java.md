@@ -1,15 +1,125 @@
 ---
 title: Java
 type: entity
-tags: [java, programming-language, oop, algorithms]
-sources: [algorithms-notes]
+tags: [java, programming-language, oop, jvm, jdbc, algorithms]
+sources: [algorithms-notes, java-coursework-notes]
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-04-26
 ---
 
 # Java
 
-Statically typed, object-oriented language. Used in university coursework for data structures and algorithms. See [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]].
+Statically typed, object-oriented language. Compiles to platform-independent bytecode executed by the [[JVM]]. Core ecosystem: JDK → JRE → JVM. See [[concepts/java-oop]] for OOP patterns, [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]].
+
+---
+
+## Ecosystem: JDK / JRE / JVM
+
+| Component | Contains | Use |
+|-----------|---------|-----|
+| **JDK** (Java Development Kit) | JRE + `javac` compiler + debugger + APIs | Building and compiling Java apps |
+| **JRE** (Java Runtime Environment) | JVM + core libraries | Running apps without development tools |
+| **JVM** (Java Virtual Machine) | Bytecode interpreter + garbage collector | Platform-independent execution; manages heap memory |
+
+- JVM converts bytecode → machine code; handles garbage collection automatically.
+- JRE is the "furnished room": runs programs, no tools to build them.
+
+Supporting ecosystem: build tools (**Maven**, **Gradle**) automate compile/package/dependency; IDEs: IntelliJ IDEA, Eclipse, NetBeans; frameworks: Spring Boot (enterprise web), Hibernate (ORM); app servers: Tomcat, JBoss; test frameworks: JUnit, TestNG.
+
+---
+
+## Development Workflow
+
+```bash
+# Compile Java file to a destination folder
+javac -d <dest_folder> <File.java>
+
+# Add current working directory's classes/ to CLASSPATH
+export CLASSPATH=$CLASSPATH:/$PWD/classes
+
+# Run a compiled class
+java ClassName
+
+# Bash alias shortcut
+alias setClassPath='export CLASSPATH=$CLASSPATH:/$PWD/classes'
+```
+
+---
+
+## Code Structure & Packages
+
+- Each public class lives in its own `.java` file named exactly after the class.
+- `package` declaration at top of file; must match the folder structure.
+- Packages group related classes, prevent naming conflicts, and control visibility.
+- Convention: reverse-domain naming (`com.company.module`).
+- `import` to include classes; prefer specific imports over wildcards.
+
+### Common Standard Library Packages
+
+| Package | Contents |
+|---------|---------|
+| `java.lang` | `String`, `Math`, `System` — auto-imported |
+| `java.util` | `ArrayList`, `HashMap`, `Collections` |
+| `java.io` | File I/O classes |
+| `java.net` | Networking |
+| `java.sql` | JDBC database connectivity |
+| `java.time` | Modern date/time API |
+
+---
+
+## Exception Handling
+
+Three categories:
+- **Checked exceptions** — verified at compile time; must be declared (`throws`) or caught. Example: `IOException`, `InterruptedException`.
+- **Unchecked exceptions** — not checked at compile time; indicate programming bugs. Example: `NullPointerException`, `IllegalArgumentException`, `IndexOutOfBoundsException`.
+- **Errors** — serious JVM-level conditions; generally don't catch. Example: `OutOfMemoryError`, `StackOverflowError`.
+
+```java
+try {
+    // code that may throw
+} catch (SpecificException e) {
+    // handle
+} catch (AnotherException | YetAnother e) {  // multi-catch block
+    // handle both types the same way
+} finally {
+    // always executes — use for resource cleanup
+}
+```
+
+Custom exceptions: extend an existing exception class (checked or unchecked) to represent app-specific conditions.
+
+---
+
+## JDBC (Database Connectivity)
+
+JDBC lives in `java.sql`. Always close connections in `finally` (or use try-with-resources). See [[concepts/sql]] for SQL query patterns.
+
+```java
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
+public class DatabaseExample {
+    public static void main(String[] args) {
+        Connection connection = null;
+        try {
+            connection = DriverManager.getConnection(
+                "jdbc:mysql://localhost:3306/mydb", "user", "password");
+            // Perform database operations
+        } catch (SQLException e) {
+            System.out.println("Database error: " + e.getMessage());
+        } finally {
+            try {
+                if (connection != null) {
+                    connection.close();
+                }
+            } catch (SQLException e) {
+                System.out.println("Error closing connection: " + e.getMessage());
+            }
+        }
+    }
+}
+```
 
 ---
 
@@ -67,4 +177,4 @@ Common classes: `btn btn-primary`, `container`, `row`, `col-md-6`, `table table-
 
 ---
 
-> [!gap] Stub — only DS&A algorithm implementations from university coursework. No notes on: Java web frameworks (Spring Boot), Java OOP patterns, JVM internals, Maven/Gradle build tools, or Java streams/lambdas.
+> [!gap] Remaining gaps: Spring Boot / Spring MVC framework, Maven/Gradle build config, Java streams + lambdas, Java concurrency (threads, synchronized, ExecutorService), Java generics deep-dive, try-with-resources pattern.

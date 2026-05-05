@@ -1,7 +1,32 @@
 # Wiki Log
 
+## [2026-04-26] ingest | java-coursework-notes
+Sources: Java-Course.md, java Escosystem.md, JRE.md, Java Comments.md, Java development.md, Java SQL.md, exceptions.md, package.md, Skills Network Editor.md (inheritance), Skills Network Editor 1.md (polymorphism), Skills Network Editor 2.md (interfaces/abstract classes), Skills Network Editor 3.md (inner classes)
+Pages created: [[concepts/java-oop]]
+Pages updated: [[entities/java]] (added ecosystem JDK/JRE/JVM, dev workflow, packages, exception handling, JDBC; updated gap callout), [[concepts/sql]] (added JDBC back-link)
+Key additions: Full JDK/JRE/JVM breakdown; javac/classpath dev commands; Java standard library packages; checked/unchecked/error exception taxonomy; JDBC boilerplate with try/finally close pattern; OOP concept page covering single/multilevel/hierarchical inheritance, method overriding, dynamic dispatch, compile-time vs runtime polymorphism, interface vs abstract class decision table, all four inner class types.
+Files skipped: JAVA SPRINGBOOT.md (empty), Java.md (still TOC — links to ingested files)
+
+---
+
 Append-only chronological record of all wiki operations.  
 Parse with: `grep "^## \[" wiki/log.md | tail -10`
+
+---
+
+## [2026-04-15] skill-create | teach
+Skill: teach — global skill for generating tutorial-style codebase teaching documents, calibrated against the user's wiki knowledge index
+Wiki pages used: [[topics/agentic-engineering]], [[entities/claude-code]]
+Skill filed to: ~/.claude/skills/teach/SKILL.md
+Analysis page: [[analyses/skill-teach]]
+
+---
+
+## [2026-04-14] skill-create | commit
+Skill: commit — global skill for clean, safe git commits with conventional commits format, security scan, dry-run mode, and correct attribution
+Wiki pages used: [[entities/git]], [[entities/claude-code]], [[topics/agentic-engineering]]
+Skill filed to: ~/.claude/skills/commit/SKILL.md
+Analysis page: [[analyses/skill-commit]]
 
 ---
 

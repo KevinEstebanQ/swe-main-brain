@@ -47,34 +47,35 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[concepts/serverless]] | FaaS concept — no server management, auto-scale, pay-per-use | kubernetes-notes |
 | [[concepts/uml]] | UML diagram types — structural vs behavioral, class diagram elements | sdlc-notes |
 | [[concepts/subagent-design]] | Full config reference (frontmatter, scopes, tool access, hooks, memory, permission modes) + design patterns for effective subagents | create-custom-subagents-docs, designing-effective-subagents-skilljar |
+| [[concepts/java-oop]] | Inheritance (single/multilevel/hierarchical), method overriding, compile-time vs runtime polymorphism, interfaces vs abstract classes, inner classes | java-coursework-notes |
 
 ---
 
 ## Entities
 
-| Page | Summary | Sources |
-|------|---------|---------|
-| [[entities/microservices]] | Patterns (SPA/BFF/Strangler), anti-patterns, vs SOA | twelve-factor-app-notes, microservices-notes |
-| [[entities/numpy]] | Typed arrays, vectorized math, broadcasting, 2D ops | numpy-notes |
-| [[entities/pandas]] | DataFrame/Series — read, select, filter, group, merge, save | pandas-notes |
-| [[entities/matplotlib]] | Python plotting — basic plots, axes, arrows | matplotlib-notes |
-| [[entities/sqlalchemy]] | Python ORM — engine, session, declarative models, queries | sqlalchemy-notes |
-| [[entities/django]] | Django setup, MTV, views, routing, admin, auth, static files, settings | django-notes |
-| [[entities/django-orm]] | Django models, relationships (1:1, M:1, M:M), QuerySet API, aggregation | django-notes |
-| [[entities/flask]] | Lightweight Python web framework — routes, request/response, CORS, security | flask-notes |
-| [[entities/fastapi]] | Async Python API framework — Pydantic models, path/query params | fastapi-notes |
-| [[entities/docker]] | Containerization — Dockerfile, image build, CLI commands | docker-notes |
-| [[entities/kubernetes]] | Container orchestration — Deployment/StatefulSet/DaemonSet, kubectl ref, rollouts | kubernetes-notes |
-| [[entities/openshift]] | Enterprise Kubernetes — BuildConfig, build triggers, oc CLI | kubernetes-notes |
-| [[entities/mongodb]] | Document NoSQL DB — mongosh CLI, pymongo CRUD, Flask integration | mongodb-notes |
-| [[entities/git]] | DVCS — key commands, branching, remote, undo, patches | git-notes |
-| [[entities/linux-bash]] | Linux FS, shell variables, I/O redirection, scripting, cron, system/network cmds | linux-notes |
-| [[entities/java]] | Java DS&A patterns — Comparator, Collections; Bootstrap integration | algorithms-notes |
-| [[entities/bootstrap]] | Bootstrap 5 CSS framework — grid, components, Django template integration | sdlc-notes |
-| [[entities/requests-lib]] | Python HTTP client — GET, POST, params, headers | requests-notes |
-| [[entities/beautifulsoup]] | HTML parser for web scraping | webscraping-notes |
-| [[entities/pyodide]] | Python in the browser (WASM), pyfetch | pyodide-notes |
-| [[entities/claude-code]] | Claude Code primitives — Subagents, Skills, Commands, Hooks; decision matrix; multi-project architecture | claude-code-best-practice-notes |
+| Page                       | Summary                                                                                                  | Sources                                      |
+| -------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| [[entities/microservices]] | Patterns (SPA/BFF/Strangler), anti-patterns, vs SOA                                                      | twelve-factor-app-notes, microservices-notes |
+| [[entities/numpy]]         | Typed arrays, vectorized math, broadcasting, 2D ops                                                      | numpy-notes                                  |
+| [[entities/pandas]]        | DataFrame/Series — read, select, filter, group, merge, save                                              | pandas-notes                                 |
+| [[entities/matplotlib]]    | Python plotting — basic plots, axes, arrows                                                              | matplotlib-notes                             |
+| [[entities/sqlalchemy]]    | Python ORM — engine, session, declarative models, queries                                                | sqlalchemy-notes                             |
+| [[entities/django]]        | Django setup, MTV, views, routing, admin, auth, static files, settings                                   | django-notes                                 |
+| [[entities/django-orm]]    | Django models, relationships (1:1, M:1, M:M), QuerySet API, aggregation                                  | django-notes                                 |
+| [[entities/flask]]         | Lightweight Python web framework — routes, request/response, CORS, security                              | flask-notes                                  |
+| [[entities/fastapi]]       | Async Python API framework — Pydantic models, path/query params                                          | fastapi-notes                                |
+| [[entities/docker]]        | Containerization — Dockerfile, image build, CLI commands                                                 | docker-notes                                 |
+| [[entities/kubernetes]]    | Container orchestration — Deployment/StatefulSet/DaemonSet, kubectl ref, rollouts                        | kubernetes-notes                             |
+| [[entities/openshift]]     | Enterprise Kubernetes — BuildConfig, build triggers, oc CLI                                              | kubernetes-notes                             |
+| [[entities/mongodb]]       | Document NoSQL DB — mongosh CLI, pymongo CRUD, Flask integration                                         | mongodb-notes                                |
+| [[entities/git]]           | DVCS — key commands, branching, remote, undo, patches                                                    | git-notes                                    |
+| [[entities/linux-bash]]    | Linux FS, shell variables, I/O redirection, scripting, cron, system/network cmds                         | linux-notes                                  |
+| [[entities/java]]          | Java ecosystem (JDK/JRE/JVM), dev workflow, packages, exception handling, JDBC, DS&A patterns            | algorithms-notes, java-coursework-notes      |
+| [[entities/bootstrap]]     | Bootstrap 5 CSS framework — grid, components, Django template integration                                | sdlc-notes                                   |
+| [[entities/requests-lib]]  | Python HTTP client — GET, POST, params, headers                                                          | requests-notes                               |
+| [[entities/beautifulsoup]] | HTML parser for web scraping                                                                             | webscraping-notes                            |
+| [[entities/pyodide]]       | Python in the browser (WASM), pyfetch                                                                    | pyodide-notes                                |
+| [[entities/claude-code]]   | Claude Code primitives — Subagents, Skills, Commands, Hooks; decision matrix; multi-project architecture | claude-code-best-practice-notes              |
 
 ---
 
@@ -84,6 +85,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 |------|---------|------|
 | [[analyses/ibm-backend-capstone]] | IBM capstone — Flask/Django/MongoDB multi-service backend + K8s deploy | 2026-04-14 |
 | [[analyses/agentic-project-blueprint]] | Decision reference for skills vs subagents, global vs project scope, build order for to-do app + self-testing app | 2026-04-14 |
+| [[analyses/skill-commit]] | Global commit skill — conventional commits, selective staging, security scan, dry-run; 100% vs 60% baseline eval | 2026-04-14 |
 
 ---
 
@@ -127,6 +129,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | nosql-notes | noSql.md | 2026-04-14 | [[concepts/nosql]] |
 | linux-notes (v2) | comands.md | 2026-04-14 | [[entities/linux-bash]] (updated) |
 | java-notes | Java.md, Helper Functions.md, Sorting Algorithms/Graphs (Java code) | 2026-04-14 | [[entities/java]] |
+| java-coursework-notes | Java-Course.md, java Escosystem.md, JRE.md, Java Comments.md, Java development.md, Java SQL.md, exceptions.md, package.md, Skills Network Editor.md, Skills Network Editor 1.md, Skills Network Editor 2.md, Skills Network Editor 3.md | 2026-04-26 | [[entities/java]] (updated), [[concepts/java-oop]] |
 | bootstrap-notes | bootstrap.md | 2026-04-14 | [[entities/bootstrap]] |
 | capstone-notes | capstone project.md, Finance Tracker Backend.md | 2026-04-14 | [[analyses/ibm-backend-capstone]] |
 | claude-code-best-practice-notes | shanraisshan_claude-code-best-practice_...md | 2026-04-14 | [[entities/claude-code]], [[topics/agentic-engineering]] |
@@ -136,4 +139,4 @@ Content catalog for swe-main-brain. Updated on every ingest.
 
 ---
 
-*Last updated: 2026-04-14 — subagent design concept page added from official docs + Skilljar course*
+*Last updated: 2026-04-26 — java-oop concept page added; entities/java expanded with ecosystem, exceptions, JDBC, packages*

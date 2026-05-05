@@ -4,20 +4,123 @@
     "type": "split",
     "children": [
       {
-        "id": "24b116449e661a1a",
+        "id": "507142c79fc3b836",
         "type": "tabs",
         "children": [
           {
-            "id": "0b7460c8ed572d2c",
+            "id": "50bb59943dafabc8",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "raw/Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Java"
+            }
+          },
+          {
+            "id": "0e8876e025ba7aa0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Java"
+            }
+          },
+          {
+            "id": "eb33cf2c05ea04db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Java"
+            }
+          },
+          {
+            "id": "303cd1be1396fd7f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/Skills Network Editor 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Skills Network Editor 3"
+            }
+          },
+          {
+            "id": "2991a1f62075c1c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/Skills Network Editor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Skills Network Editor"
+            }
+          },
+          {
+            "id": "fa212a3ef8502f7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/entities/java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "java"
+            }
+          },
+          {
+            "id": "7fc9a7d4e3bc170e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/Java Collections.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Java Collections"
+            }
+          },
+          {
+            "id": "fa8f0ea910598b93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/topics/monitoring-observability.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "monitoring-observability"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -49,7 +152,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "token",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -179,45 +282,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "0b7460c8ed572d2c",
+  "active": "7fc9a7d4e3bc170e",
   "lastOpenFiles": [
+    "Pasted image 20260426181442.png",
+    "Untitled.canvas",
+    "raw/Java Collections.md",
+    "wiki/entities/java.md",
+    "wiki/index.md",
+    "raw/Skills Network Editor 3.md",
+    "wiki/index.md.tmp.4393.1777241292218",
+    "wiki/index.md.tmp.4393.1777241285888",
+    "wiki/index.md.tmp.4393.1777241272756",
+    "wiki/concepts/sql.md.tmp.4393.1777241263598",
+    "wiki/concepts/java-oop.md",
+    "raw/Skills Network Editor.md",
+    "raw/Skills Network Editor 2.md",
+    "raw/Skills Network Editor 1.md",
+    "raw/package.md",
+    "Clippings",
+    "wiki/entities/docker.md",
+    "raw/Java development.md",
+    "raw/Java.md",
+    "raw/Java SQL.md",
+    "raw/exceptions.md",
+    "wiki/topics/monitoring-observability.md",
+    "raw/Java Comments.md",
+    "raw/java Escosystem.md",
+    "raw/Java-Course.md",
+    "raw/CLAUDE 1.md",
+    "raw/JAVA SPRINGBOOT.md",
+    "raw/JRE.md",
+    "raw/assets/Pasted image 20260422152950.png",
+    "wiki/entities/sqlalchemy.md",
+    "wiki/entities/django-orm.md",
+    "wiki/topics/sdlc.md",
+    "wiki/entities/mongodb.md",
+    "wiki/log.md.tmp.10171.1776226791993",
+    "wiki/analyses/skill-teach.md.tmp.10171.1776226785591",
+    "wiki/log.md.tmp.145111.1776219951930",
     "wiki/log.md.tmp.100317.1776203467903",
     "wiki/index.md.tmp.100317.1776203460301",
-    "wiki/index.md.tmp.100317.1776203457311",
-    "wiki/index.md.tmp.100317.1776203453792",
-    "wiki/topics/agentic-engineering.md.tmp.100317.1776203443505",
-    "wiki/entities/claude-code.md.tmp.100317.1776203431635",
-    "wiki/concepts/subagent-design.md",
-    "wiki/concepts/subagent-design.md.tmp.100317.1776203425909",
-    "raw/Create custom subagents.md",
-    "raw/divmod.md",
-    "CLAUDE.md",
-    "raw/Create custom subagents 1.md",
-    "Clippings",
     "raw/assets/03-admin-site.png",
-    "wiki/topics/agentic-engineering.md",
-    "wiki/index.md",
-    "wiki/overview.md",
-    "raw/Designing effective subagents.md",
-    "CLAUDE.md.tmp.79100.1776201640573",
-    "CLAUDE.md.tmp.79100.1776201636032",
-    "report.html",
-    "wiki/analyses/agentic-project-blueprint.md",
-    "wiki/entities/claude-code.md",
-    "raw/shanraisshan_claude-code-best-practice_ from vibe coding to agentic engineering - practice makes claude perfect.md",
-    "raw/DevSecOps.md",
-    "wiki/entities/django.md",
-    "raw/Django Authentications and Authorization.md",
-    "raw/Django views example.md",
-    "wiki/analyses/ibm-backend-capstone.md",
-    "wiki/log.md",
-    "raw/OSI model.md",
-    "wiki/concepts/osi-model.md",
-    "wiki/entities/requests-lib.md",
-    "wiki/topics/security.md",
-    "raw/Securing Secrets with pass.md",
-    "raw/Git and Github.md",
-    "wiki/entities/numpy.md",
     "raw/assets/Pasted image 20260409135333.png",
     "raw/assets/Pasted image 20260409144546.png",
     "raw/assets/Pasted image 20260409144520.png",
@@ -225,7 +330,6 @@
     "raw/assets/Pasted image 20260409144405.png",
     "raw/assets/Pasted image 20260409144341.png",
     "raw/assets/Pasted image 20260409142034.png",
-    "raw/assets/Pasted image 20260409141304.png",
-    "raw/assets/Pasted image 20260409140153.png"
+    "raw/assets/Pasted image 20260409141304.png"
   ]
 }
