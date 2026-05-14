@@ -9,7 +9,7 @@ updated: 2026-04-14
 
 # Bootstrap
 
-CSS framework for responsive, mobile-first web UI. Provides pre-built components and a grid system. Commonly used with Django templates. See [[entities/django]].
+CSS framework for responsive, mobile-first web UI. Provides pre-built components and a grid system. Built on top of [[concepts/css-flexbox]] for layout. Commonly used with [[entities/html]] and [[entities/django]] templates.
 
 ---
 

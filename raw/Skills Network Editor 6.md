@@ -1,0 +1,22 @@
+---
+title: "Skills Network Editor"
+source: "https://author-ide.skills.network/render?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZF9pbnN0cnVjdGlvbnNfdXJsIjoiaHR0cHM6Ly9jZi1jb3Vyc2VzLWRhdGEuczMudXMuY2xvdWQtb2JqZWN0LXN0b3JhZ2UuYXBwZG9tYWluLmNsb3VkLzZIM3M1Wl8zWGVjbURfTkI1RURnb2cvQ29kaW5nJTIwQ2hlYXRzaGVldCUyME1vZHVsZSUyMDEtdjEubWQ_dD0xNzUxNTQ0NzkwIiwidG9vbF90eXBlIjoidGhlaWEiLCJhdGxhc19maWxlX2lkIjoyOTA2MjIsImFkbWluIjpmYWxzZSwiaWF0IjoxNzUxNTQ0NzkxfQ.vr3ODP5m63OwDNT3BnEsQJdqJHybl7Zox-qWJxJk9RA"
+author:
+published:
+created: 2026-05-13
+description: "Skills Network Author IDE"
+tags:
+  - "clippings"
+---
+## Using Maven with Spring
+
+Maven is used in Spring to manage dependencies, build projects, and automate tasks such as compiling, packaging, and deploying applications. It simplifies project configuration with a standardized pom.xml file, ensuring consistent builds and easy integration of Spring dependencies.
+
+| **Description** | **Example** |
+| --- | --- |
+| **Managing external libraries with dependencies**: This part of the `pom.xml` file ensures that required external libraries are included in the project. Each dependency specifies a `<groupId>` (organization or vendor), an `<artifactId>` (library name), and a `<version>` (specific release). Maven automatically downloads and manages these dependencies. | ``` 1<dependencies>     <dependency>         <groupId>org.springframework.boot</groupId>         <artifactId>spring-boot-starter-web</artifactId>         <version>2.7.0</version>     </dependency> </dependencies> ``` |
+| **Configuring the build process**: This part defines how the project is compiled and packaged. It includes plugins such as the `maven-compiler-plugin`, which specifies the Java version for source code compatibility. | ``` 1<build>     <plugins>         <plugin>             <groupId>org.apache.maven.plugins</groupId>             <artifactId>maven-compiler-plugin</artifactId>             <version>3.8.1</version>             <configuration>                 <source>1.8</source>                 <target>1.8</target>             </configuration>         </plugin>     </plugins> </build> ``` |
+| **Adding custom repositories for dependencies**: If required dependencies are not available in the default Maven Central repository, this part allows you to specify additional repositories where Maven can look for them. | ``` 1<repositories>     <repository>         <id>spring-releases</id>         <url>https://repo.spring.io/release</url>     </repository> </repositories> ``` |
+| **Defining project-wide properties**: This feature allows setting reusable values such as the Java version, making configuration easier to maintain across the project. | ``` 1<properties>     <java.version>1.8</java.version> </properties> ``` |
+| **Managing different environments with profiles**: Profiles help configure different settings for various environments (e.g., development, testing, production). They can be activated using command-line options. | ``` 1<profiles>     <profile>         <id>dev</id>         <properties>             <env>development</env>         </properties>     </profile> </profiles> ``` |
+| **Complete example of a Maven project (pom.xml)**: This is a full example of a `pom.xml` file that manages dependencies, build configurations, and plugins for a simple Spring Boot application. | ``` 1<project xmlns="<a href="http://maven.apache.org/POM/4.0.0"" target="_blank" rel="noopener noreferrer">http://maven.apache.org/POM/4.0.0"          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">     <modelVersion>4.0.0</modelVersion>      <groupId>com.example</groupId>     <artifactId>spring-demo</artifactId>     <version>1.0-SNAPSHOT</version>     <packaging>jar</packaging>      <dependencies>         <dependency>             <groupId>org.springframework.boot</groupId>             <artifactId>spring-boot-starter-web</artifactId>             <version>2.7.0</version>         </dependency>     </dependencies>      <build>         <plugins>             <plugin>                 <groupId>org.springframework.boot</groupId>                 <artifactId>spring-boot-maven-plugin</artifactId>             </plugin>         </plugins>     </build> </project> ``` |

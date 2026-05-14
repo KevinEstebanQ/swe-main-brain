@@ -48,6 +48,9 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[concepts/uml]] | UML diagram types — structural vs behavioral, class diagram elements | sdlc-notes |
 | [[concepts/subagent-design]] | Full config reference (frontmatter, scopes, tool access, hooks, memory, permission modes) + design patterns for effective subagents | create-custom-subagents-docs, designing-effective-subagents-skilljar |
 | [[concepts/java-oop]] | Inheritance (single/multilevel/hierarchical), method overriding, compile-time vs runtime polymorphism, interfaces vs abstract classes, inner classes | java-coursework-notes |
+| [[concepts/css-flexbox]] | Flexbox layout model — container/item properties, justify-content, align-items, flex-direction, flex-wrap, common patterns | html-css-notes |
+| [[concepts/spring-annotations]] | Full Spring annotation reference — @Component/@Controller/@RestController/@Autowired/@Bean/@Configuration + HTTP mapping + injection annotations; classified by placement level | spring-framework-coursework-notes |
+| [[concepts/maven]] | Maven build tool — pom.xml structure (coords/deps/build/repos/props/profiles), CLI commands, lifecycle phases, IntelliJ integration | spring-framework-coursework-notes |
 
 ---
 
@@ -76,6 +79,8 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[entities/beautifulsoup]] | HTML parser for web scraping                                                                             | webscraping-notes                            |
 | [[entities/pyodide]]       | Python in the browser (WASM), pyfetch                                                                    | pyodide-notes                                |
 | [[entities/claude-code]]   | Claude Code primitives — Subagents, Skills, Commands, Hooks; decision matrix; multi-project architecture | claude-code-best-practice-notes              |
+| [[entities/html]]          | HTML5 document structure, common elements (headings/links/lists/tables/img), semantic tags (section/article/nav), embedding (audio/canvas) | html-css-notes |
+| [[entities/spring]]        | Spring Framework ecosystem — Core/MVC/Boot/Security/Data/Cloud; IoC/DI/Beans/AOP deep dive; Spring Boot (auto-config, Actuator, embedded server); Spring Initializr; Maven project setup; XML vs annotation DI patterns | java-spring-notes, spring-framework-coursework-notes |
 
 ---
 
@@ -130,6 +135,10 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | linux-notes (v2) | comands.md | 2026-04-14 | [[entities/linux-bash]] (updated) |
 | java-notes | Java.md, Helper Functions.md, Sorting Algorithms/Graphs (Java code) | 2026-04-14 | [[entities/java]] |
 | java-coursework-notes | Java-Course.md, java Escosystem.md, JRE.md, Java Comments.md, Java development.md, Java SQL.md, exceptions.md, package.md, Skills Network Editor.md, Skills Network Editor 1.md, Skills Network Editor 2.md, Skills Network Editor 3.md | 2026-04-26 | [[entities/java]] (updated), [[concepts/java-oop]] |
+| java-collections-notes | Java Collections.md | 2026-05-13 | [[entities/java]] (updated — Collections section) |
+| java-spring-notes | Java Spring.md | 2026-05-13 | [[entities/spring]] |
+| html-css-notes | css.md, html skills network.md, skills network html.md, Skills Network Editor 4.md | 2026-05-13 | [[entities/html]], [[concepts/css-flexbox]] |
+| spring-framework-coursework-notes | Defining Spring boot Java.md, Maving with Sprint -Java-.md, Skills Network Editor 5.md, Skills Network Editor 6.md, Skills Network Editor 7.md, Skills Network Editor 8.md, Spring Boot.md, Spring Initializr.md, Spring annotations.md, Spring highlights.md, essential spring concepts.md | 2026-05-13 | [[concepts/spring-annotations]], [[concepts/maven]], [[entities/spring]] (updated) |
 | bootstrap-notes | bootstrap.md | 2026-04-14 | [[entities/bootstrap]] |
 | capstone-notes | capstone project.md, Finance Tracker Backend.md | 2026-04-14 | [[analyses/ibm-backend-capstone]] |
 | claude-code-best-practice-notes | shanraisshan_claude-code-best-practice_...md | 2026-04-14 | [[entities/claude-code]], [[topics/agentic-engineering]] |
@@ -139,4 +148,4 @@ Content catalog for swe-main-brain. Updated on every ingest.
 
 ---
 
-*Last updated: 2026-04-26 — java-oop concept page added; entities/java expanded with ecosystem, exceptions, JDBC, packages*
+*Last updated: 2026-05-13 — spring-annotations concept + maven concept added; entities/spring expanded with IoC/DI/Beans/AOP deep dive, Spring Boot features, Spring Initializr workflow, Maven project setup, XML vs annotation DI patterns*

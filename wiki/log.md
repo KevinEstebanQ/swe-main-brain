@@ -1,5 +1,23 @@
 # Wiki Log
 
+## [2026-05-13] ingest | spring-framework-coursework-notes
+Sources: Defining Spring boot Java.md, Maving with Sprint -Java-.md, Skills Network Editor 5.md, Skills Network Editor 6.md, Skills Network Editor 7.md, Skills Network Editor 8.md, Spring Boot.md, Spring Initializr.md, Spring annotations.md, Spring highlights.md, essential spring concepts.md
+Pages created: [[concepts/spring-annotations]] (full annotation reference — @Component/@Controller/@RestController/@Autowired/@Bean/@Configuration/HTTP mapping annotations; classified by placement level; @Controller vs @RestController decision table), [[concepts/maven]] (pom.xml structure: coordinates/deps/build/repos/properties/profiles; CLI command reference; build lifecycle phases; IntelliJ integration; minimal Spring Boot pom.xml)
+Pages updated: [[entities/spring]] (added: Beans/Application Context/IoC/Autowiring concepts deep dive; Spring Boot feature table — auto-config/embedded server/Actuator/externalized config; Spring Framework vs Spring Boot comparison table; Spring Initializr step-by-step workflow; Maven project setup with XML-based and annotation-based DI Hello World examples; links to new concept pages; updated gap callout)
+Files skipped: none — all 11 files had substantive content
+Key additions: IoC/DI/Autowiring conceptual model clarified; ClassPathXmlApplicationContext vs AnnotationConfigApplicationContext patterns; @RestController = @Controller + @ResponseBody explained; pom.xml section-by-section breakdown with profiles; Maven lifecycle phase ordering; Spring Initializr 7-step workflow.
+
+---
+
+## [2026-05-13] ingest | html-css-notes + java-collections-notes + java-spring-notes
+Sources: css.md, html skills network.md, skills network html.md, Skills Network Editor 4.md, Java Collections.md, Java Spring.md
+Pages created: [[entities/html]] (HTML5 structure, common elements, semantic tags, embedding), [[concepts/css-flexbox]] (Flexbox container/item properties + patterns), [[entities/spring]] (Spring ecosystem overview — Core/MVC/Boot/Security/Data/Cloud)
+Pages updated: [[entities/java]] (added Collections Framework section: List/Set/Map with ArrayList/LinkedList/HashSet/TreeSet/HashMap/TreeMap; updated gap callout to point to spring entity), [[entities/bootstrap]] (added back-links to html and css-flexbox)
+Key additions: Flexbox property reference with all 8 container/item props; HTML5 semantic tag decision table (section vs article); Spring Boot @RestController pattern; JCF ArrayList vs LinkedList/HashSet vs TreeSet/HashMap vs TreeMap comparison tables; Collections.sort with Comparator + lambda patterns.
+Files skipped: CLAUDE 1.md (project CLAUDE.md file — not knowledge content), Claude.md (Claude Code settings notes — already covered in entities/claude-code)
+
+---
+
 ## [2026-04-26] ingest | java-coursework-notes
 Sources: Java-Course.md, java Escosystem.md, JRE.md, Java Comments.md, Java development.md, Java SQL.md, exceptions.md, package.md, Skills Network Editor.md (inheritance), Skills Network Editor 1.md (polymorphism), Skills Network Editor 2.md (interfaces/abstract classes), Skills Network Editor 3.md (inner classes)
 Pages created: [[concepts/java-oop]]

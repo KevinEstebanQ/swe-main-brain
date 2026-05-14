@@ -1,15 +1,15 @@
 ---
 title: Java
 type: entity
-tags: [java, programming-language, oop, jvm, jdbc, algorithms]
-sources: [algorithms-notes, java-coursework-notes]
+tags: [java, programming-language, oop, jvm, jdbc, algorithms, collections]
+sources: [algorithms-notes, java-coursework-notes, java-collections-notes, java-spring-notes]
 created: 2026-04-14
-updated: 2026-04-26
+updated: 2026-05-13
 ---
 
 # Java
 
-Statically typed, object-oriented language. Compiles to platform-independent bytecode executed by the [[JVM]]. Core ecosystem: JDK → JRE → JVM. See [[concepts/java-oop]] for OOP patterns, [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]].
+Statically typed, object-oriented language. Compiles to platform-independent bytecode executed by the [[JVM]]. Core ecosystem: JDK → JRE → JVM. See [[concepts/java-oop]] for OOP patterns, [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]], [[entities/spring]] for the Spring framework ecosystem.
 
 ---
 
@@ -177,4 +177,56 @@ Common classes: `btn btn-primary`, `container`, `row`, `col-md-6`, `table table-
 
 ---
 
-> [!gap] Remaining gaps: Spring Boot / Spring MVC framework, Maven/Gradle build config, Java streams + lambdas, Java concurrency (threads, synchronized, ExecutorService), Java generics deep-dive, try-with-resources pattern.
+## Java Collections Framework (JCF)
+
+`java.util` — groups of objects for storing, retrieving, manipulating aggregate data.
+
+### Core Interfaces
+
+| Interface | Ordered? | Duplicates? | Common Implementations |
+|-----------|----------|-------------|----------------------|
+| `List` | Yes | Yes | `ArrayList`, `LinkedList` |
+| `Set` | No | No | `HashSet`, `TreeSet` |
+| `Map` | No (keys unique) | Values yes | `HashMap`, `TreeMap` |
+
+### List: ArrayList vs LinkedList
+
+| | `ArrayList` | `LinkedList` |
+|-|------------|-------------|
+| Backing structure | Dynamic array | Doubly linked list |
+| Random access `get(i)` | O(1) fast | O(n) slow |
+| Insert/remove (middle) | O(n) slow | O(1) fast |
+| Use when | Index access dominant | Frequent insert/remove at ends |
+
+### Set: HashSet vs TreeSet
+
+| | `HashSet` | `TreeSet` |
+|-|-----------|-----------|
+| Order | Unordered | Sorted (natural order) |
+| Null values | Allowed | Not allowed |
+
+### Map: HashMap vs TreeMap
+
+| | `HashMap` | `TreeMap` |
+|-|-----------|-----------|
+| Key order | Unordered | Keys sorted |
+| Null keys | Allowed | Not allowed |
+
+### Sorting a Collection
+
+```java
+// Sort with a Comparator (e.g., tasks by priority descending)
+Collections.sort(todoList, new Comparator<Task>() {
+    @Override
+    public int compare(Task t1, Task t2) {
+        return Integer.compare(t2.getPriority(), t1.getPriority());
+    }
+});
+
+// Lambda shorthand (Java 8+)
+todoList.sort((t1, t2) -> Integer.compare(t2.getPriority(), t1.getPriority()));
+```
+
+---
+
+> [!gap] Remaining gaps: Maven/Gradle build config, Java streams + lambdas, Java concurrency (threads, synchronized, ExecutorService), Java generics deep-dive, try-with-resources pattern. Spring covered in [[entities/spring]].
