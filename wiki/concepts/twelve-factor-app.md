@@ -9,7 +9,7 @@ updated: 2026-04-13
 
 # Twelve-Factor App
 
-A methodology for building scalable, maintainable, portable software-as-a-service applications. Originally formulated by Adam Wiggins at Heroku. Closely aligned with [[microservices]] and [[topics/cloud-native|cloud-native]] architecture.
+A methodology for building scalable, maintainable, portable software-as-a-service applications. Originally formulated by Adam Wiggins at Heroku. Closely aligned with [[entities/microservices]] and cloud-native architecture.
 
 The core goal: apps that can be deployed anywhere, scaled horizontally, and maintained without environment-specific tribal knowledge.
 
@@ -95,7 +95,7 @@ This separation is what makes apps portable (run anywhere), scalable (add proces
 
 ## Related Concepts
 
-- [[microservices]] — 12-factor is a natural fit for microservices; each service is an independent 12-factor app
+- [[entities/microservices]] — 12-factor is a natural fit for microservices; each service is an independent 12-factor app
 - [[concepts/stateless-architecture|stateless architecture]] — Factors VI and VIII depend on this
 - [[concepts/immutable-infrastructure|immutable infrastructure]] — Factor V (immutable releases) aligns with this
 - [[concepts/environment-variables|environment variables]] — Factor III

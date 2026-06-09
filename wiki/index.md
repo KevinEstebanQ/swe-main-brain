@@ -51,6 +51,7 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | [[concepts/css-flexbox]] | Flexbox layout model — container/item properties, justify-content, align-items, flex-direction, flex-wrap, common patterns | html-css-notes |
 | [[concepts/spring-annotations]] | Full Spring annotation reference — @Component/@Controller/@RestController/@Autowired/@Bean/@Configuration + HTTP mapping + injection annotations; classified by placement level | spring-framework-coursework-notes |
 | [[concepts/maven]] | Maven build tool — pom.xml structure (coords/deps/build/repos/props/profiles), CLI commands, lifecycle phases, IntelliJ integration | spring-framework-coursework-notes |
+| [[concepts/spring-rest-api]] | Spring Boot REST patterns — ResponseEntity, Optional\<T\> for 404s, full CRUD endpoints, service layer, model POJOs, Maven run commands | spring-boot-advanced-notes |
 
 ---
 
@@ -139,13 +140,14 @@ Content catalog for swe-main-brain. Updated on every ingest.
 | java-spring-notes | Java Spring.md | 2026-05-13 | [[entities/spring]] |
 | html-css-notes | css.md, html skills network.md, skills network html.md, Skills Network Editor 4.md | 2026-05-13 | [[entities/html]], [[concepts/css-flexbox]] |
 | spring-framework-coursework-notes | Defining Spring boot Java.md, Maving with Sprint -Java-.md, Skills Network Editor 5.md, Skills Network Editor 6.md, Skills Network Editor 7.md, Skills Network Editor 8.md, Spring Boot.md, Spring Initializr.md, Spring annotations.md, Spring highlights.md, essential spring concepts.md | 2026-05-13 | [[concepts/spring-annotations]], [[concepts/maven]], [[entities/spring]] (updated) |
+| spring-boot-advanced-notes | Spring Boot Structure.md, Spring Example on CLI.md, Spring REST API example.md, Managing springboot app.md, Skills Network Editor 1 1.md | 2026-05-15 | [[concepts/spring-rest-api]] (new), [[entities/spring]] (updated — project structure, logging, exception handling, embedded servers, Maven run commands, app config) |
 | bootstrap-notes | bootstrap.md | 2026-04-14 | [[entities/bootstrap]] |
 | capstone-notes | capstone project.md, Finance Tracker Backend.md | 2026-04-14 | [[analyses/ibm-backend-capstone]] |
 | claude-code-best-practice-notes | shanraisshan_claude-code-best-practice_...md | 2026-04-14 | [[entities/claude-code]], [[topics/agentic-engineering]] |
 | create-custom-subagents-docs | Create custom subagents.md | 2026-04-14 | [[concepts/subagent-design]] |
 | designing-effective-subagents-skilljar | Designing effective subagents.md | 2026-04-14 | [[concepts/subagent-design]] |
-| *(skipped)* | MySQL.md (empty), qualifications.md (empty), Projects.md (stub), Python.md (TOC), Aprendizaje/useful Functions/Sorting Algorithms/Searching Algorithms.md (TOC), IBM backend.md (TOC), DataBases.md (TOC), git.md (empty), Searching.md (empty), WEBDEV.md (TOC), c++.md (empty), cursos.md (TOC), Programming Languages.md (TOC), Django deployment.md (empty) | — | no pages |
+| *(skipped)* | MySQL.md (empty), qualifications.md (empty), Projects.md (stub), Python.md (TOC), Aprendizaje/useful Functions/Sorting Algorithms/Searching Algorithms.md (TOC), IBM backend.md (TOC), DataBases.md (TOC), git.md (empty), Searching.md (empty), WEBDEV.md (TOC), c++.md (empty), cursos.md (TOC), Programming Languages.md (TOC), Django deployment.md (empty), Skills Network Editor 9.md (duplicate of Skills Network Editor 1 1.md) | — | no pages |
 
 ---
 
-*Last updated: 2026-05-13 — spring-annotations concept + maven concept added; entities/spring expanded with IoC/DI/Beans/AOP deep dive, Spring Boot features, Spring Initializr workflow, Maven project setup, XML vs annotation DI patterns*
+*Last updated: 2026-05-15 — concepts/spring-rest-api added; entities/spring expanded with project structure, logging, exception handling (@ExceptionHandler/@ControllerAdvice), embedded servers (Tomcat/Jetty/Undertow), Maven run commands, and application.properties/yml config*

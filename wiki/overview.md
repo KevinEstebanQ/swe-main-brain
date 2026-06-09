@@ -31,6 +31,7 @@ A personal second brain for software engineering knowledge. This wiki accumulate
 | Observability | [[topics/monitoring-observability]] | Prometheus/Grafana/OTel setup covered |
 | Security | [[topics/security]], [[concepts/web-security-attacks]], [[concepts/osi-model]] | DevSecOps + attack types + tools |
 | SDLC & Architecture | [[topics/sdlc]], [[concepts/twelve-factor-app]], [[entities/microservices]], [[concepts/uml]] | Solid architectural foundation |
+| Java & Spring | [[entities/java]], [[concepts/java-oop]], [[entities/spring]], [[concepts/spring-annotations]], [[concepts/maven]], [[concepts/spring-rest-api]] | Ecosystem, OOP, Spring Boot, REST API, exception handling, embedded servers |
 | Dev tools | [[entities/git]], [[entities/linux-bash]], [[concepts/rest-api]], [[entities/bootstrap]] | Practical coverage |
 | Projects | [[analyses/ibm-backend-capstone]] | IBM capstone architecture documented |
 
@@ -38,6 +39,7 @@ A personal second brain for software engineering knowledge. This wiki accumulate
 
 ## Active Threads
 
+- **Spring / Java** — ecosystem + IoC/DI + Spring Boot REST patterns now covered. Gap: Spring Data JPA, Spring Security, `@SpringBootTest`.
 - **Django** — admin, auth, static files added. Gap: Django REST Framework, Celery.
 - **Algorithms** — all IBM coursework integrated (sort + graph). Gap: dynamic programming, recursion, Python implementations.
 - **DevOps** — K8s deployment strategies, rolling updates, OpenShift, serverless covered. Gap: CI/CD pipelines, Helm, IaC.
@@ -57,7 +59,7 @@ A personal second brain for software engineering knowledge. This wiki accumulate
 
 > [!gap] Dynamic programming and recursion — weak area per profile. No coverage yet.
 > [!gap] CI/CD pipelines (GitHub Actions, Jenkins) — referenced in SDLC and DevSecOps but no hands-on notes.
-> [!gap] Spring Boot / Java web frameworks — Java coverage limited to DS&A algorithms.
+> [!gap] Spring Data JPA — entity mapping, `JpaRepository`, `@Transactional`. Spring Security — filter chain, OAuth2, JWT. Spring Boot testing — `@SpringBootTest`, `@MockBean`.
 > [!gap] Kafka / message queues — referenced in event-driven architecture but not ingested.
 
 ---

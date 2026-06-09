@@ -9,7 +9,7 @@ updated: 2026-04-14
 
 # REST API & HTTP
 
-Representational State Transfer. Architectural style for building web services over HTTP. See [[entities/flask]], [[entities/fastapi]], [[entities/requests-lib]].
+Representational State Transfer. Architectural style for building web services over HTTP. See [[entities/flask]], [[entities/fastapi]], [[entities/requests-lib]] for Python implementations; [[concepts/spring-rest-api]] for the Spring Boot / Java implementation with ResponseEntity and CRUD patterns.
 
 ---
 

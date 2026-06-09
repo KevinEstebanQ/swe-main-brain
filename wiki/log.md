@@ -1,5 +1,25 @@
 # Wiki Log
 
+## [2026-05-15] lint | health-check
+Issues found and fixed:
+1. **BROKEN LINKS (5)** — `[[JVM]]` in entities/java.md (removed — no standalone JVM page; mention is enough); `[[microservices]]` ×2 in concepts/twelve-factor-app.md (corrected to `[[entities/microservices]]`); `[[wiki/index]]` + `[[wiki/overview]]` ×2 in log.md old entries (corrected to `[[index]]` + `[[overview]]`); `[[OOP]]` in topics/python.md gap callout (updated to `[[concepts/java-oop]]` + noted Python OOP still missing).
+2. **Stale overview.md** — Knowledge Gaps removed "Spring Boot / Java web frameworks" (now covered); added Java/Spring row to Current Shape table; added Spring to Active Threads; gap updated to JPA/Security/Testing.
+3. **Missing cross-references in new spring sections** — entities/spring.md: Application Configuration now links to `[[concepts/twelve-factor-app]]` (Factor III); Exception Handling now links to `[[concepts/rest-api]]` (status codes); Embedded Servers now links to `[[entities/docker]]` + `[[entities/microservices]]`.
+4. **Stale gap in topics/python.md** — Django/Flask/FastAPI gap callout corrected (all three are now ingested).
+Low-inbound pages checked: analyses/skill-teach (1 — acceptable for a skill record), index/log/overview (meta pages — intentionally low).
+Suggested future sources: Spring Data JPA tutorial, Spring Security quickstart, Python OOP advanced patterns, GitHub Actions CI/CD guide, dynamic programming problem set.
+
+---
+
+## [2026-05-15] ingest | spring-boot-advanced-notes
+Sources: Spring Boot Structure.md, Spring Example on CLI.md, Spring REST API example.md, Managing springboot app.md, Skills Network Editor 1 1.md
+Pages created: [[concepts/spring-rest-api]] (ResponseEntity<T> pattern, Optional<T> for 404, full CRUD controller, service layer with @Service, model POJO structure, key annotation quick-reference table, Maven run commands)
+Pages updated: [[entities/spring]] (added: Project Structure section with package layout; Application Configuration section — properties vs YAML, profiles; Logging section — logback/slf4j, Logger declaration, per-package log levels; Exception Handling section — @ExceptionHandler + @ControllerAdvice with examples; Embedded Servers section — Tomcat/Jetty/Undertow comparison, WAR vs JAR rationale, config properties; Maven Run Commands section — clean install/exec:java/spring-boot:run/java -jar; updated gap callout); [[concepts/spring-annotations]] (updated gap callout — noted @Service/@Repository/@RequestBody now covered in spring-rest-api; added back-link); [[concepts/rest-api]] (added back-link to spring-rest-api for Spring/Java implementation)
+Files skipped: Skills Network Editor 9.md (exact duplicate of Skills Network Editor 1 1.md)
+Key additions: ResponseEntity<T> wrapping status + body; Optional<T>.map().orElseGet() for clean 404 handling; controller/service/model separation with code examples; @ControllerAdvice for global exception handling; embedded server comparison table (Tomcat/Jetty/Undertow); application.yml nested config pattern; LoggerFactory.getLogger() declaration pattern; mvn exec:java vs mvn spring-boot:run distinction.
+
+---
+
 ## [2026-05-13] ingest | spring-framework-coursework-notes
 Sources: Defining Spring boot Java.md, Maving with Sprint -Java-.md, Skills Network Editor 5.md, Skills Network Editor 6.md, Skills Network Editor 7.md, Skills Network Editor 8.md, Spring Boot.md, Spring Initializr.md, Spring annotations.md, Spring highlights.md, essential spring concepts.md
 Pages created: [[concepts/spring-annotations]] (full annotation reference — @Component/@Controller/@RestController/@Autowired/@Bean/@Configuration/HTTP mapping annotations; classified by placement level; @Controller vs @RestController decision table), [[concepts/maven]] (pom.xml structure: coordinates/deps/build/repos/properties/profiles; CLI command reference; build lifecycle phases; IntelliJ integration; minimal Spring Boot pom.xml)
@@ -96,7 +116,7 @@ Pending at end of session: ~30 files — see INGEST_CONTINUATION.md
 Sources: 33 raw files (Python study notes, IBM coursework, built-in function docs)
 Strategy: 6 pure-TOC/empty files skipped; 12 built-in function files consolidated into one page; Open.md+different files.md consolidated; engine.md folded into sqlalchemy.md
 Pages created (16): [[topics/python]], [[topics/data-python]], [[concepts/python-builtins]], [[concepts/python-generators-iterators]], [[concepts/python-io]], [[concepts/regex]], [[concepts/python-testing]], [[entities/numpy]], [[entities/pandas]], [[entities/matplotlib]], [[entities/sqlalchemy]], [[entities/requests-lib]], [[entities/beautifulsoup]], [[entities/pyodide]], [[entities/microservices]] (existed, kept), [[concepts/twelve-factor-app]] (existed, kept)
-Pages updated: [[wiki/index]], [[wiki/overview]]
+Pages updated: [[index]], [[overview]]
 Key additions: Python ecosystem well-seeded. Major gaps flagged: Django/FastAPI/Flask not ingested, DS&A entirely absent, Docker/K8s not ingested.
 
 ---
@@ -119,7 +139,7 @@ Effect: Skill creation from any project will now automatically check for and rea
 ## [2026-04-13] ingest | twelve-factor-app-notes
 Source: raw/12 factor app methodology.md (personal notes)
 Pages created: [[concepts/twelve-factor-app]], [[entities/microservices]]
-Pages updated: [[wiki/index]], [[wiki/overview]]
+Pages updated: [[index]], [[overview]]
 Key additions: Full breakdown of all 12 factors with callouts for warnings, contradictions, and gaps. Microservices stub created from source reference. Identified 5 gap pages to create on future ingests (stateless-architecture, immutable-infrastructure, environment-variables, cloud-native, secrets-management).
 
 ---

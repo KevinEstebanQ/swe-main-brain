@@ -184,4 +184,6 @@ Tells Spring to write the method's return value directly to the HTTP response bo
 
 ---
 
-> [!gap] Not yet covered: `@Transactional` (transaction management), `@Aspect` / `@Around` / `@Before` (AOP), `@Entity` / `@Repository` / `@Service` (Spring Data / layered arch stereotypes), `@SpringBootApplication` (meta-annotation combining `@Configuration` + `@EnableAutoConfiguration` + `@ComponentScan`).
+> [!note] `@Service`, `@Repository`, `@RequestBody`, and `ResponseEntity` usage in full CRUD controllers is covered in [[concepts/spring-rest-api]]. `@ExceptionHandler` and `@ControllerAdvice` exception patterns are in [[entities/spring]].
+
+> [!gap] Not yet covered: `@Transactional` (transaction management), `@Aspect` / `@Around` / `@Before` (AOP), `@Entity` (JPA entity mapping), `@SpringBootApplication` (meta-annotation combining `@Configuration` + `@EnableAutoConfiguration` + `@ComponentScan`), `@Valid` (Bean Validation trigger).

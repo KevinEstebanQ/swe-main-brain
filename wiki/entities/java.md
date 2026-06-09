@@ -9,7 +9,7 @@ updated: 2026-05-13
 
 # Java
 
-Statically typed, object-oriented language. Compiles to platform-independent bytecode executed by the [[JVM]]. Core ecosystem: JDK → JRE → JVM. See [[concepts/java-oop]] for OOP patterns, [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]], [[entities/spring]] for the Spring framework ecosystem.
+Statically typed, object-oriented language. Compiles to platform-independent bytecode executed by the JVM. Core ecosystem: JDK → JRE → JVM. See [[concepts/java-oop]] for OOP patterns, [[concepts/graph-algorithms]], [[concepts/sorting-algorithms]], [[topics/algorithms]], [[entities/spring]] for the Spring framework ecosystem.
 
 ---
 

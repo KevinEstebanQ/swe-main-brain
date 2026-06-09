@@ -40,6 +40,6 @@ Hub page for all Python knowledge in this wiki. Comfortable language — notes f
 
 ## Key Gaps
 
-> [!gap] OOP notes referenced in raw/Python.md (`[[OOP]]`) but no source ingested yet. Django, Flask, FastAPI all referenced but not ingested.
+> [!gap] Python OOP notes not yet ingested (referenced in raw/Python.md). Java OOP is covered at [[concepts/java-oop]] but Python-specific OOP (dunder methods, dataclasses, ABCs) has no page yet. Django, Flask, FastAPI are now ingested — see [[entities/django]], [[entities/flask]], [[entities/fastapi]].
 
 > [!gap] `[[IBM backend]]` is a linked topic with no wiki page — covers SDLC, Git, Linux, Docker, K8s, Microservices, DevSecOps. High-value future ingest area.
