@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "44791dd50426019c",
+        "id": "9f9cb707db468595",
         "type": "tabs",
         "children": [
           {
-            "id": "08105361b81842eb",
+            "id": "07a5289fa60736b4",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "raw/assets/03-admin-site.png"
+                "file": "raw/12 factor app methodology.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "03-admin-site"
+              "icon": "lucide-file",
+              "title": "12 factor app methodology"
             }
           }
         ]
@@ -76,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 401.5
+    "width": 205.5
   },
   "right": {
     "id": "e57013ababe01903",
@@ -181,8 +183,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "d04b68f231a176f4",
+  "active": "07a5289fa60736b4",
   "lastOpenFiles": [
+    "wiki/index.md",
+    "raw/assets/03-admin-site.png",
     "wiki/log.md.tmp.178175.0bbd51a7567d",
     "wiki/index.md.tmp.178175.b75ae516a7a7",
     "wiki/index.md.tmp.178175.f24243da7f8b",
@@ -197,7 +201,6 @@
     "wiki/concepts/spring-annotations.md",
     "raw/Skills Network Editor 8.md",
     "raw/Spring Boot.md",
-    "wiki/log.md.tmp.146643.a028c6e0ad3e",
     "raw/Skills Network Editor 7.md",
     "raw/assets/Pasted image 20251230231120.png",
     "raw/Skills Network Editor 6.md",
@@ -212,7 +215,6 @@
     "wiki/entities/spring.md",
     "wiki/concepts/css-flexbox.md",
     "wiki/entities/html.md",
-    "wiki/index.md",
     "raw/Java Spring.md",
     "raw/css.md",
     "raw/html skills network.md",
@@ -223,7 +225,6 @@
     "Pasted image 20260426181442.png",
     "Untitled.canvas",
     "raw/assets/Pasted image 20260422152950.png",
-    "raw/assets/03-admin-site.png",
     "raw/assets/Pasted image 20260409135333.png",
     "raw/assets/Pasted image 20260409144546.png",
     "raw/assets/Pasted image 20260409144520.png",

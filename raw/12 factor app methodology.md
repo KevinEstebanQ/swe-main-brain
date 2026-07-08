@@ -1,6 +1,7 @@
 [[Microservices]]
 # Factor 1: Code Base
-always track changes in a Version control System, a codebase and an app have a one to one relationship
+always track changes in a Version control System, a codebase and an app have a one to one relationship.
+ this is a change
 
 ## Factor 2: Dependencies
 an app is only as reliable as it least reliable dependency, explicitly declare all dependencies
